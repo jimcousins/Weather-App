@@ -13,34 +13,34 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 3.74,
-    "feels_like": 1.35,
-    "temp_min": 3.36,
-    "temp_max": 4.59,
-    "pressure": 1030,
-    "humidity": 93,
-    "sea_level": 1030,
+    "temp": 7.71,
+    "feels_like": 6.47,
+    "temp_min": 6.26,
+    "temp_max": 7.73,
+    "pressure": 1029,
+    "humidity": 87,
+    "sea_level": 1029,
     "grnd_level": 992
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.57,
-    "deg": 100
+    "speed": 2.06,
+    "deg": 60
   },
   "clouds": {
     "all": 0
   },
-  "dt": 1796887544,
+  "dt": 1796951757,
   "sys": {
     "type": 1,
     "id": 6434,
     "country": "ES",
-    "sunrise": 1796889247,
-    "sunset": 1796921997
+    "sunrise": 1796975698,
+    "sunset": 1797008399
   },
   "timezone": 3600,
   "id": 3109642,
   "name": "Santiago de Compostela",
   "cod": 200,
-  "_last_updated_utc": "2026-12-10T07:25:44.475Z"
+  "_last_updated_utc": "2026-12-11T01:15:57.093Z"
 }
